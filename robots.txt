@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog-z1tuc7.indowin.cfd/sitemap.xml
